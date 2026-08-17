@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.nav {
+  background-color: orangered;
+}
+.nav ul {
+  display: flex;
+  flex-direction: row;
+
+  list-style: none;
+}
+ul li {
+  margin: 10px;
+}
+.nav :global(.active) {
+  background-color: green;
+}
